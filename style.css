@@ -1,0 +1,182 @@
+/* تنسيق صفحة البحث - CSS ودورها في التحكم في مظهر صفحات الويب */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Tahoma, Arial, sans-serif;
+  font-size: 17px;
+  line-height: 1.9;
+  color: #1f2933;
+  background-color: #f3f4f6;
+  margin: 0;
+  padding: 20px;
+}
+
+/* ===== الترويسة وبيانات الطالبة ===== */
+header {
+  max-width: 800px;
+  margin: 0 auto 20px auto;
+  padding: 22px 26px;
+  background-color: white;
+  border: 1px solid #d5d9e0;
+  border-top: 6px solid #1f3a5f;
+  border-radius: 6px;
+}
+header h1 {
+  margin: 0 0 12px 0;
+  font-size: 28px;
+  line-height: 1.5;
+  color: #1f3a5f;
+}
+header p {
+  margin: 2px 0;
+  font-size: 16px;
+  color: #4a5568;
+}
+
+/* ===== الأقسام (بطاقات) ===== */
+main {
+  max-width: 800px;
+  margin: auto;
+}
+.card {
+  background-color: white;
+  border: 1px solid #d5d9e0;
+  border-radius: 6px;
+  padding: 20px 26px;
+  margin-bottom: 18px;
+}
+h2 {
+  margin-top: 0;
+  padding-bottom: 6px;
+  font-size: 24px;
+  color: #1f3a5f;
+  border-bottom: 2px solid #d5d9e0;
+}
+h3 {
+  margin-top: 24px;
+  margin-bottom: 4px;
+  font-size: 19px;
+  color: #2f4b73;
+}
+p {
+  text-align: justify;
+}
+ul {
+  padding-right: 24px;
+}
+a {
+  color: #1f3a5f;
+}
+a:hover {
+  color: #2f7d4f;
+}
+
+/* ===== الصورة ===== */
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 15px auto 0 auto;
+  border: 1px solid #d5d9e0;
+}
+
+/* ===== الجدول ===== */
+.table-wrap {
+  overflow: auto;
+}
+table, th, td {
+  border: 1px solid #b8c0cc;
+  border-collapse: collapse;
+}
+table {
+  width: 100%;
+}
+th, td {
+  padding: 10px 12px;
+  text-align: right;
+}
+th {
+  background-color: #1f3a5f;
+  color: white;
+}
+tr:nth-child(even) {
+  background-color: #f3f5f8;
+}
+
+/* ===== الأزرار ===== */
+.buttons {
+  display: flex;
+  flex-wrap: wrap;
+  margin-top: 14px;
+}
+button {
+  margin-left: 10px;
+  margin-bottom: 6px;
+  padding: 8px 20px;
+  border: 1px solid #1f3a5f;
+  border-radius: 4px;
+  background-color: #1f3a5f;
+  color: white;
+  font-family: inherit;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+button:hover {
+  background-color: #2f5486;
+}
+button.secondary {
+  background-color: white;
+  color: #1f3a5f;
+}
+button.secondary:hover {
+  background-color: #e8edf5;
+}
+
+/* ===== رسالة الترحيب ===== */
+.welcome-text {
+  margin: 10px 0 0 0;
+  padding: 10px 14px;
+  background-color: #eaf4ee;
+  border-right: 4px solid #2f7d4f;
+  color: #1d4d31;
+  text-align: right;
+}
+
+footer {
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: center;
+  font-size: 14px;
+  color: gray;
+}
+
+/* ===== الموبايل ===== */
+@media (max-width: 600px) {
+  body {
+    padding: 10px;
+    font-size: 16px;
+  }
+  header {
+    padding: 16px;
+  }
+  header h1 {
+    font-size: 22px;
+  }
+  .card {
+    padding: 14px 16px;
+  }
+  h2 {
+    font-size: 21px;
+  }
+  p {
+    text-align: right;
+  }
+  th, td {
+    padding: 8px;
+    font-size: 14px;
+  }
+}
